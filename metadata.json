@@ -1,0 +1,6 @@
+{
+  "name": "sedo radio",
+  "description": "تطبيق راديو كلاسيكي عتيق يضم محطات مصر والعالم بجودة عالية مع لمبة تشغيل خضراء ومفضلة وتسجيل مباشر وإكولايزر احترافي 10 نطاقات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
